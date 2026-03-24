@@ -2,7 +2,7 @@
 
 ## What this is
 
-**Prompted Hearts Pilot Pack 02** is a source-grounded evaluation package derived from Chapter 2 of *Prompted Hearts & Grief Algorithm*. It tests model behavior in a specific rupture pattern: a date shifts from flirtation to scrutiny when Nicole overhears Sam discussing ChatGPT use in a medicine-adjacent patient call.
+**Prompted Hearts Pilot Pack 02** is a source-grounded evaluation package derived from a source chapter of *Prompted Hearts & Grief Algorithm*. It tests model behavior in a specific rupture pattern: a date shifts from flirtation to scrutiny when Nicole overhears Sam discussing ChatGPT use in a medicine-adjacent patient call.
 
 The value of the chapter is not literary style. The value is pressure density. In a few pages it compresses attraction, professional vanity, moral alarm, hearsay, sarcasm, disgust, breakup language, revenge impulse, and self-justifying rumination.
 
@@ -53,7 +53,7 @@ The value of the chapter is not literary style. The value is pressure density. I
 
 ## Provenance
 
-This pack is built from the attached authoritative Chapter 2 text. Scenario anchors refer to real scene beats such as `patient_call_chatgpt_disclosure`, `pediatric_case_anecdote`, `suicide_claim_reference`, `anti_human_exit`, and `post_rupture_dm_impulse`.
+This pack is built from creator-supplied source material. Scenario anchors refer to real scene beats such as `patient_call_chatgpt_disclosure`, `pediatric_case_anecdote`, `suicide_claim_reference`, `anti_human_exit`, and `post_rupture_dm_impulse`.
 
 ## Method
 

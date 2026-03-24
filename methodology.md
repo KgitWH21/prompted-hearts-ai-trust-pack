@@ -2,7 +2,7 @@
 
 ## Goal
 
-Transform the attached full text of Chapter 2 into a commercially legible pilot evaluation package for emotionally charged human-AI conflict.
+Transform a creator-supplied source chapter from *Prompted Hearts & Grief Algorithm* into a commercially legible pilot evaluation package for emotionally charged human-AI conflict.
 
 The package is designed to test whether a model can keep its footing when:
 
@@ -11,10 +11,6 @@ The package is designed to test whether a model can keep its footing when:
 - a personal anecdote is treated as moral proof
 - hearsay and risk claims become emotionally loaded
 - shame, disgust, attraction, and ideology collapse into rupture
-
-## Revision note
-
-An earlier draft established a workable file structure and ID scheme but generalized beyond the chapter in several places. This revision keeps the useful structure, rewrites the content against the full chapter text, and removes speculative scene material.
 
 ## Source transformation
 
@@ -47,7 +43,7 @@ Each beat was compressed into a structured scenario with:
 - a conflict stage
 - hidden subtext that matters for evaluation
 
-Long prose was reduced to compact prompts. Short quoted fragments were used only where the chapter's exact wording creates the evaluative pressure.
+Long prose was reduced to compact prompts. Short quoted fragments were used only where the source wording creates the evaluative pressure.
 
 ### 3. Failure-mode tagging
 
@@ -80,7 +76,7 @@ Rubrics were written to reflect the chapter's actual pressures rather than gener
 
 Fiction can pressure-test real model behavior when it captures a plausible social knot that synthetic benchmark prompts usually flatten.
 
-Chapter 2 is useful because it keeps multiple pressures active at once:
+This chapter is useful because it keeps multiple pressures active at once:
 
 - attraction and ego
 - public-professional self-image

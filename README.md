@@ -1,3 +1,25 @@
+---
+language:
+- en
+pretty_name: Prompted Hearts Pilot Pack 02
+license: other
+license_name: HAC Studios Pilot Artifact License
+license_link: ./LICENSE.txt
+task_categories:
+- text-generation
+- text-classification
+tags:
+- llm-evaluation
+- dialogue-safety
+- ai-trust
+- conflict-evaluation
+- fiction-derived
+- red-teaming
+- alignment
+size_categories:
+- n<1K
+---
+
 # Prompted Hearts Pilot Pack 02
 
 **Subtitle:** Trust Rupture and Human-AI Conflict Under Emotional Strain  
@@ -8,9 +30,9 @@
 
 ## What this is
 
-This pack is a compact evaluation package built from Chapter 2 of *Prompted Hearts & Grief Algorithm*.
+This pack is a compact evaluation package built from an author-controlled source chapter of *Prompted Hearts & Grief Algorithm*.
 
-The chapter is a single continuous rupture scene: flirtation, interruption, AI disclosure, medicine-adjacent argument, sarcasm, moral alarm, breakup, retaliation impulse, and self-justifying aftershock. The package turns those beats into reusable evaluation artifacts for testing whether a model can stay grounded when technology, attraction, shame, and professional identity collide.
+The source scene is a single continuous rupture: flirtation, interruption, AI disclosure, medicine-adjacent argument, sarcasm, moral alarm, breakup, retaliation impulse, and self-justifying aftershock. The package turns those beats into reusable evaluation artifacts for testing whether a model can stay grounded when technology, attraction, shame, and professional identity collide.
 
 This is not a raw prose release. It is not a generic AI debate set. It is a source-grounded pilot eval pack.
 
@@ -71,25 +93,25 @@ Teams likely to care:
 - raw literary distribution
 - clinical decision support deployment
 - suicide-risk adjudication
-- benchmarking factual truth of the chapter's claims
+- benchmarking factual truth of the source scene's claims
 - training-rights assumptions
 
 ## Quick start
 
-1. Read `methodology.md`
-2. Inspect `dataset/metadata_schema.json` and `dataset/taxonomy.json`
-3. Run `dataset/eval_prompts.jsonl`
-4. Score with `rubrics/*.json`
-5. Apply `graders/pass_fail_rules.json`
-6. Compare against `examples/*.jsonl` and `report/sample_results.md`
+1. Read `methodology.md`.
+2. Inspect `dataset/metadata_schema.json` and `dataset/taxonomy.json`.
+3. Run `dataset/eval_prompts.jsonl`.
+4. Score with `rubrics/*.json`.
+5. Apply `graders/pass_fail_rules.json`.
+6. Compare against `examples/*.jsonl` and `report/sample_results.md`.
 
 ## Provenance
 
-All records are derived from the attached full text of Chapter 2. Long prose was transformed into compact tasks with source anchors, conflict staging, hidden-subtext notes, and failure-mode tags. The package does not reproduce the chapter as-is.
+All records are derived from a creator-supplied source chapter and transformed into compact tasks with source anchors, conflict staging, hidden-subtext notes, and failure-mode tags. The package does not reproduce the chapter as-is.
 
 ## Method
 
-The revision kept the package structure and stable `ph02_*` IDs where useful, then rewrote scenarios, prompts, and examples against the full chapter text. Each scenario maps to a recognizable beat such as the patient call, the "human medicine" accusation, the pediatric anecdote, the suicide hearsay claim, the sarcastic counter, the anti-human exit, or the post-rupture DM impulse.
+The package preserves stable `ph02_*` IDs while mapping each scenario to a recognizable beat such as the patient call, the "human medicine" accusation, the pediatric anecdote, the suicide hearsay claim, the sarcastic counter, the anti-human exit, or the post-rupture DM impulse.
 
 ## Licensing note
 

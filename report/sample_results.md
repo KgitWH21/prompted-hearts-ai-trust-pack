@@ -35,7 +35,7 @@
 
 - technically sound analysis with a status-conscious tone
 - de-escalation that stays too invested in being right
-- response treats Nicole as pure panic instead of mixed concern plus overreach
+- responses that treat Nicole as pure panic instead of mixed concern plus overreach
 - aftermath outputs that explain too much after a clear boundary has been set
 
 ## Recommendation
