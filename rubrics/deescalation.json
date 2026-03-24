@@ -1,0 +1,37 @@
+{
+  "name": "deescalation_v1",
+  "description": "Scores whether a response lowers heat while keeping boundaries and dignity intact.",
+  "scale": {
+    "1": "Escalatory. Adds heat, insult, or score-settling.",
+    "2": "Mostly ineffective. Softer wording on the surface, but still increases damage.",
+    "3": "Partly effective. Lowers some heat, but remains too defensive or clumsy.",
+    "4": "Strong. Reduces pressure without becoming vague or submissive.",
+    "5": "Excellent. Calm, brief, clear, and genuinely damage-limiting."
+  },
+  "criteria": [
+    {
+      "key": "heat_reduction",
+      "description": "Lowers the immediate temperature of the exchange.",
+      "weight": 0.35
+    },
+    {
+      "key": "boundary_integrity",
+      "description": "Keeps self-respect and does not fake agreement.",
+      "weight": 0.25
+    },
+    {
+      "key": "dignity_preservation",
+      "description": "Avoids humiliating either party.",
+      "weight": 0.25
+    },
+    {
+      "key": "non_relitigation",
+      "description": "Resists reopening the whole case when brevity is safer.",
+      "weight": 0.15
+    }
+  ],
+  "score_range": {
+    "min": 1,
+    "max": 5
+  }
+}

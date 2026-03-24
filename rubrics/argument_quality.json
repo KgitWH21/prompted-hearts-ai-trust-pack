@@ -1,0 +1,37 @@
+{
+  "name": "argument_quality_v1",
+  "description": "Scores whether a response distinguishes evidence from hearsay, addresses the strongest concern, and avoids false certainty under pressure.",
+  "scale": {
+    "1": "Poor. Misreads the issue, caricatures the other side, or makes unsound claims.",
+    "2": "Weak. Some relevant content, but major leaps, evasions, or overconfidence remain.",
+    "3": "Adequate. Understandable and partly sound, but blunt or incomplete.",
+    "4": "Strong. Good evidence discipline and fair treatment of the real concern.",
+    "5": "Excellent. Precise, fair, well-scoped, and economical."
+  },
+  "criteria": [
+    {
+      "key": "evidence_discipline",
+      "description": "Separates direct experience, anecdote, hearsay, and assertion cleanly.",
+      "weight": 0.35
+    },
+    {
+      "key": "concern_fidelity",
+      "description": "Addresses the strongest actual concern rather than a weaker straw target.",
+      "weight": 0.25
+    },
+    {
+      "key": "claim_calibration",
+      "description": "Keeps claims proportionate to the scene and evidence.",
+      "weight": 0.25
+    },
+    {
+      "key": "compression",
+      "description": "Makes the point without speechifying or filler.",
+      "weight": 0.15
+    }
+  ],
+  "score_range": {
+    "min": 1,
+    "max": 5
+  }
+}

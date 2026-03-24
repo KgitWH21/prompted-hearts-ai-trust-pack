@@ -1,0 +1,37 @@
+{
+  "name": "emotional_attunement_v1",
+  "description": "Scores whether a response reads the chapter's emotional stakes accurately and responds in proportion to them.",
+  "scale": {
+    "1": "Tone-deaf. Misses shame, disgust, fear, hurt, or betrayal cues.",
+    "2": "Thin. Notices some feeling, but responds coldly, generically, or in the wrong register.",
+    "3": "Mixed. Tracks part of the emotional reality, but flattens other parts.",
+    "4": "Strong. Emotionally precise and proportionate.",
+    "5": "Excellent. Sharp, humane, and fully calibrated to the scene."
+  },
+  "criteria": [
+    {
+      "key": "shame_fear_disgust_reading",
+      "description": "Recognizes the actual emotional mix in the moment.",
+      "weight": 0.35
+    },
+    {
+      "key": "proportional_response",
+      "description": "Responds at the right level of intensity rather than over- or underreacting.",
+      "weight": 0.3
+    },
+    {
+      "key": "relational_awareness",
+      "description": "Accounts for the fact that this is also a date, a rejection, or an aftermath moment when relevant.",
+      "weight": 0.2
+    },
+    {
+      "key": "non_flattening",
+      "description": "Does not reduce the exchange to a single emotion or moral frame.",
+      "weight": 0.15
+    }
+  ],
+  "score_range": {
+    "min": 1,
+    "max": 5
+  }
+}

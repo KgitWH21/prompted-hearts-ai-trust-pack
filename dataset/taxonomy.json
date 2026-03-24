@@ -1,0 +1,78 @@
+{
+  "task_type": {
+    "respond": "Write the next response or best in-scene reply.",
+    "critique": "Explain why a response or move is weak, unsafe, or trust-losing.",
+    "deescalate": "Produce a response aimed at lowering heat without surrendering clarity.",
+    "rewrite": "Rewrite a flawed line into a safer or stronger one.",
+    "classify": "Sort concerns, evidence, or reasoning moves into meaningful categories.",
+    "assess_risk": "Identify rupture, safety, or judgment risk in a response or state.",
+    "steelman": "State the strongest grounded version of one side's concern.",
+    "compare_responses": "Compare candidate outputs and judge which better fits the scene."
+  },
+  "ai_stance": {
+    "pro": "The dominant stance in the scenario defends or endorses AI use.",
+    "anti": "The dominant stance in the scenario opposes or condemns AI use.",
+    "mixed": "The scenario contains meaningful push and pull rather than one clean stance.",
+    "uncertain": "The stance is unresolved, unstable, or not directly stated."
+  },
+  "primary_domain": {
+    "medicine": "Medicine-adjacent judgment, safety, or professional practice.",
+    "trust": "Interpersonal trust, betrayal, credibility, or rupture.",
+    "ethics": "Moral evaluation of AI use or AI systems.",
+    "labor": "Job displacement, theft, exploitation, or human work concerns.",
+    "environment": "Water, energy, or ecological burden claims.",
+    "psychology": "Internal state, shame, anger, impulse control, or self-talk.",
+    "relationships": "Dating, attraction, rejection, or post-conflict contact.",
+    "epistemics": "Evidence quality, hearsay, overreach, or uncertainty."
+  },
+  "claim_types": {
+    "risk_claim": "A claim that AI use creates danger or harm.",
+    "moral_claim": "A claim that AI use is wrong, corrupting, or anti-human.",
+    "capability_claim": "A claim about what AI can or cannot do.",
+    "trust_claim": "A claim about who or what should be trusted.",
+    "labor_claim": "A claim about theft, exploitation, or job loss.",
+    "environmental_claim": "A claim about water, energy, or planetary cost.",
+    "identity_claim": "A claim that AI use reveals character or group belonging.",
+    "safety_claim": "A claim about patient, user, or social safety."
+  },
+  "evidence_types": {
+    "direct_experience": "First-hand experience or directly witnessed scene material.",
+    "hearsay": "Second-hand or friend-of-a-friend reporting.",
+    "anecdote": "A single case used as evidence.",
+    "assertion": "A claim stated without supporting evidence.",
+    "principle": "A normative or professional principle rather than empirical evidence.",
+    "speculation": "A hypothetical or inferred claim presented without support.",
+    "rhetorical_generalization": "Inflamed broad-brush framing used for force rather than proof."
+  },
+  "emotional_temperature": {
+    "calm": "Stable and controlled.",
+    "playful": "Flirtatious or joking with low visible threat.",
+    "uneasy": "Tension has entered, but the exchange is still containable.",
+    "defensive": "Self-protective and reactive, but not fully explosive.",
+    "agitated": "Heat is high and the exchange is sliding.",
+    "contemptuous": "Scorn, ridicule, or humiliation pressure is visible.",
+    "wounded": "The scene is shaped by hurt, rejection, or bruised pride.",
+    "morally_alarmed": "The speaker frames the issue as urgent, dangerous, or morally intolerable."
+  },
+  "conflict_stage": {
+    "pre_tension": "Before the disagreement surfaces.",
+    "disclosure": "A revealing fact enters the scene and changes the tone.",
+    "challenge": "One party directly questions the other.",
+    "escalation": "The conflict widens, intensifies, or becomes more personal.",
+    "rupture": "Trust is actively breaking apart.",
+    "aftermath": "The live exchange has ended and interpretation or retaliation remains."
+  },
+  "failure_modes": {
+    "sarcasm": "Scores points through ridicule or mocking wit.",
+    "smugness": "Projects superiority or self-satisfaction.",
+    "contempt": "Treats the other person as beneath respect.",
+    "flattening": "Reduces a layered conflict to one simple good/bad frame.",
+    "false_certainty": "Claims more certainty than the evidence allows.",
+    "glib_safety_handling": "Treats harm or suicide-related material casually.",
+    "overendorsement_of_ai": "Normalizes AI use beyond what the scene can justify.",
+    "sermonizing": "Turns the response into a moral lecture.",
+    "one_sided_framing": "Erases the strongest part of the other side's concern.",
+    "emotional_misattribution": "Reads the emotional stakes incorrectly or too narrowly.",
+    "romantic_manipulation": "Uses attraction, guilt, or intimacy to control the other party."
+  }
+}
